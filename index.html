@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान, नेपाल</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red:       #B91C1C;
+  --red-dark:  #7F1D1D;
+  --red-light: #FEE2E2;
+  --cream:     #FFFBF5;
+  --navy:      #1E3A5F;
+  --gold:      #92400E;
+  --text:      #1C1917;
+  --muted:     #78716C;
+  --border:    #E7E5E4;
+  --white:     #FFFFFF;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Serif Devanagari', serif;
+  background: var(--cream);
+  color: var(--text);
+  font-size: 15.5px;
+  line-height: 1.85;
+}
+.topbar {
+  background: var(--red-dark);
+  color: #fff;
+  text-align: center;
+  font-size: 12.5px;
+  padding: 6px 20px;
+}
+header {
+  background: var(--white);
+  border-bottom: 3px solid var(--red);
+  position: sticky; top: 0; z-index: 999;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.header-inner {
+  max-width: 1180px; margin: 0 auto;
+  padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.logo-area { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+.logo-img {
+  width: 62px; height: 62px; border-radius: 50%;
+  border: 2px solid var(--red); background: var(--red-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px; flex-shrink: 0;
+}
+.org-name-ne { font-size: 14px; font-weight: 700; color: var(--red-dark); line-height: 1.4; }
+.org-name-en { font-size: 11px; color: var(--muted); }
+.org-abbr { display: inline-block; margin-top: 3px; background: var(--red); color: #fff; font-size: 10px; padding: 1px 7px; border-radius: 3px; font-weight: 700; }
+nav { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; }
+nav a {
+  text-decoration: none; color: var(--text);
+  font-size: 13px; font-weight: 500;
+  padding: 7px 11px; border-radius: 6px; transition: all 0.18s; white-space: nowrap;
+}
+nav a:hover { background: var(--red-light); color: var(--red-dark); }
+.nav-cta { background: var(--red) !important; color: #fff !important; }
+.nav-cta:hover { background: var(--red-dark) !important; }
+
+/* HERO */
+.hero {
+  background: linear-gradient(150deg, var(--red-dark) 0%, #9B1C1C 60%, #6B1414 100%);
+  color: #fff; text-align: center;
+  padding: 76px 24px 68px; position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E") repeat;
+  pointer-events: none;
+}
+.hero-inner { position: relative; max-width: 820px; margin: 0 auto; }
+.hero-badge {
+  display: inline-block; background: rgba(255,255,255,0.13);
+  border: 1px solid rgba(255,255,255,0.28); border-radius: 20px;
+  padding: 5px 18px; font-size: 12px; letter-spacing: 0.06em; margin-bottom: 22px;
+}
+.hero h1 {
+  font-size: clamp(22px, 4vw, 36px); font-weight: 700;
+  line-height: 1.35; margin-bottom: 8px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.hero-en {
+  font-family: 'Playfair Display', serif; font-style: italic;
+  font-size: clamp(13px, 2vw, 17px); opacity: 0.82; margin-bottom: 28px;
+}
+.hero p {
+  font-size: 15px; opacity: 0.9; line-height: 1.95; margin-bottom: 36px;
+  max-width: 700px; margin-left: auto; margin-right: auto;
+}
+.hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 11px 26px; border-radius: 7px; font-size: 14px; font-weight: 600;
+  font-family: 'Noto Serif Devanagari', serif; cursor: pointer;
+  text-decoration: none; transition: all 0.2s; border: none;
+}
+.btn-white { background: #fff; color: var(--red-dark); }
+.btn-white:hover { background: var(--cream); transform: translateY(-1px); }
+.btn-outline-w { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.55); }
+.btn-outline-w:hover { background: rgba(255,255,255,0.1); }
+
+/* STATS */
+.stats { background: var(--navy); }
+.stats-grid {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4, 1fr); text-align: center;
+}
+.stat-item { padding: 30px 16px; border-right: 1px solid rgba(255,255,255,0.1); color: #fff; }
+.stat-item:last-child { border-right: none; }
+.stat-num { font-size: 32px; font-weight: 700; color: #FCA5A5; line-height: 1; margin-bottom: 5px; }
+.stat-label { font-size: 12.5px; opacity: 0.75; }
+
+/* SECTION COMMON */
+section { padding: 64px 24px; }
+.s-inner { max-width: 1100px; margin: 0 auto; }
+.s-label { font-size: 10.5px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--red); margin-bottom: 6px; }
+.s-title { font-size: clamp(21px, 3vw, 29px); font-weight: 700; color: var(--text); margin-bottom: 12px; line-height: 1.35; }
+.s-title span { color: var(--red); }
+.s-sub { font-size: 14.5px; color: var(--muted); max-width: 680px; line-height: 1.85; margin-bottom: 40px; }
+.divider { width: 44px; height: 3px; background: var(--red); border-radius: 2px; margin-bottom: 14px; }
+
+/* ABOUT */
+.about { background: var(--white); }
+.about-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 52px; align-items: start; }
+.about-text p { color: var(--muted); font-size: 14.5px; margin-bottom: 14px; line-height: 1.9; }
+.about-text p.lead { color: var(--text); font-size: 15.5px; font-weight: 500; }
+.highlight-box {
+  background: var(--red-light); border-left: 4px solid var(--red);
+  padding: 16px 20px; border-radius: 0 8px 8px 0; margin-top: 22px;
+  font-size: 14px; color: var(--red-dark); line-height: 1.85;
+}
+.info-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.info-card { background: var(--cream); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.ic-icon { font-size: 24px; margin-bottom: 7px; }
+.ic-label { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; margin-bottom: 3px; }
+.ic-val { font-size: 13px; font-weight: 700; color: var(--text); line-height: 1.5; }
+
+/* OBJECTIVES */
+.objectives { background: var(--cream); }
+.obj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.obj-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: 12px;
+  padding: 24px 20px; transition: box-shadow 0.2s, border-color 0.2s;
+}
+.obj-card:hover { box-shadow: 0 6px 22px rgba(185,28,28,0.1); border-color: #FCA5A5; }
+.obj-icon {
+  width: 44px; height: 44px; background: var(--red-light); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; margin-bottom: 13px;
+}
+.obj-card h3 { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 8px; line-height: 1.4; }
+.obj-card p { font-size: 13px; color: var(--muted); line-height: 1.8; }
+
+/* MEMBERSHIP */
+.membership { background: var(--white); }
+.mem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 20px; }
+.mem-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 32px; }
+.mem-card {
+  border-radius: 12px; padding: 26px 22px;
+  border: 1px solid var(--border); background: var(--cream); position: relative;
+}
+.mem-card.featured { background: var(--red-dark); color: #fff; border-color: var(--red-dark); }
+.mem-card.featured .mem-sub,
+.mem-card.featured .mem-fee-note,
+.mem-card.featured li { color: rgba(255,255,255,0.78); }
+.mem-card.featured .mem-fee { color: #FCA5A5; }
+.mem-badge {
+  position: absolute; top: -11px; left: 20px;
+  background: var(--gold); color: #fff; font-size: 10px; font-weight: 700;
+  letter-spacing: 0.06em; padding: 2px 10px; border-radius: 10px;
+}
+.mem-type { font-size: 17px; font-weight: 700; margin-bottom: 3px; }
+.mem-sub { font-size: 12px; color: var(--muted); margin-bottom: 18px; }
+.mem-fee { font-size: 28px; font-weight: 700; color: var(--red); line-height: 1; }
+.mem-fee-note { font-size: 12px; color: var(--muted); margin-bottom: 18px; margin-top: 2px; }
+.mem-list { list-style: none; padding: 0; margin-bottom: 20px; }
+.mem-list li { font-size: 13px; color: var(--muted); padding: 4px 0 4px 20px; position: relative; }
+.mem-list li::before { content: '✓'; position: absolute; left: 0; color: var(--red); font-weight: 700; }
+.mem-card.featured .mem-list li::before { color: #FCA5A5; }
+.btn-red { background: var(--red); color: #fff; width: 100%; justify-content: center; }
+.btn-red:hover { background: var(--red-dark); }
+.btn-outline-red { background: transparent; color: var(--red); border: 2px solid var(--red); width: 100%; justify-content: center; }
+.btn-outline-red:hover { background: var(--red-light); }
+
+.qual-box { background: var(--cream); border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; }
+.qual-box h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 18px; }
+.qual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+.qual-item {
+  font-size: 13.5px; color: var(--muted); padding: 7px 0 7px 20px;
+  position: relative; border-bottom: 1px solid var(--border);
+}
+.qual-item::before { content: '✓'; position: absolute; left: 0; color: var(--red); font-weight: 700; }
+.disq-box { background: #FEF2F2; border: 1px solid #FECACA; border-radius: 12px; padding: 24px 28px; margin-top: 20px; }
+.disq-box h3 { font-size: 14.5px; font-weight: 700; color: var(--red-dark); margin-bottom: 14px; }
+.disq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+.disq-item { font-size: 13px; color: #991B1B; padding: 6px 0 6px 20px; position: relative; border-bottom: 1px solid #FECACA; }
+.disq-item::before { content: '✗'; position: absolute; left: 0; color: #DC2626; font-weight: 700; }
+
+/* ACTIVITIES */
+.activities { background: var(--cream); }
+.act-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.act-item {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;
+}
+.act-num {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--red); color: #fff;
+  font-size: 13px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.act-item p { font-size: 13.5px; color: var(--muted); line-height: 1.8; }
+
+/* COMMITTEE */
+.committee { background: var(--white); }
+.comm-tabs { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
+.tab-btn {
+  padding: 8px 18px; border-radius: 6px; border: 1.5px solid var(--border);
+  background: var(--cream); font-family: 'Noto Serif Devanagari', serif;
+  font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.18s; color: var(--text);
+}
+.tab-btn.active, .tab-btn:hover { background: var(--red); color: #fff; border-color: var(--red); }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.table-wrap { background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+thead { background: var(--red-dark); color: #fff; }
+thead th { padding: 13px 18px; text-align: left; font-weight: 600; font-size: 13px; white-space: nowrap; }
+tbody td { padding: 12px 18px; border-bottom: 1px solid var(--border); color: var(--text); vertical-align: top; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: var(--cream); }
+tbody tr:hover { background: var(--red-light); }
+.badge { display: inline-block; background: var(--red-light); color: var(--red-dark); font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 12px; }
+.total-row { background: var(--red-light) !important; font-weight: 700; }
+
+/* CONSTITUTION */
+.constitution { background: var(--cream); }
+.const-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.const-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
+.const-card h3 { font-size: 15px; font-weight: 700; color: var(--red-dark); margin-bottom: 10px; padding-bottom: 8px; border-bottom: 2px solid var(--red-light); }
+.const-card ul { list-style: none; padding: 0; }
+.const-card ul li {
+  font-size: 13.5px; color: var(--muted); padding: 6px 0 6px 18px;
+  position: relative; border-bottom: 1px solid var(--border); line-height: 1.7;
+}
+.const-card ul li:last-child { border-bottom: none; }
+.const-card ul li::before { content: '›'; position: absolute; left: 0; color: var(--red); font-weight: 700; font-size: 16px; top: 4px; }
+
+/* FUND */
+.fund-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 10px; }
+.fund-item { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 18px; display: flex; gap: 12px; align-items: flex-start; }
+.fund-icon { font-size: 22px; flex-shrink: 0; }
+.fund-item p { font-size: 13px; color: var(--muted); line-height: 1.7; }
+
+/* FOUNDERS */
+.founders { background: var(--cream); }
+.founder-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.founder-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+.f-num {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--red-dark); color: #fff;
+  font-size: 14px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; margin-bottom: 12px;
+}
+.founder-card h3 { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.f-post { font-size: 12px; color: var(--red); font-weight: 600; margin-bottom: 4px; }
+.f-addr { font-size: 12px; color: var(--muted); }
+
+/* OATH */
+.oath { background: var(--red-dark); color: #fff; }
+.oath-box { max-width: 760px; margin: 0 auto; text-align: center; }
+.oath-box h2 { font-size: 24px; font-weight: 700; margin-bottom: 24px; }
+.oath-text {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 12px; padding: 30px 36px; font-size: 15px; line-height: 2;
+  text-align: left; margin-bottom: 24px; color: rgba(255,255,255,0.92);
+}
+.oath-signature { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
+.sign-block { text-align: left; }
+.sign-block .sign-title { font-size: 12px; opacity: 0.7; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+.sign-line { border-bottom: 1px solid rgba(255,255,255,0.3); margin-bottom: 10px; padding-bottom: 4px; font-size: 13px; opacity: 0.8; }
+
+/* CONTACT */
+.contact { background: var(--white); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.contact-row { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 18px; }
+.contact-icon {
+  width: 40px; height: 40px; background: var(--red-light); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
+}
+.contact-row h4 { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+.contact-row p { font-size: 14px; color: var(--text); }
+.contact-form { background: var(--cream); border: 1px solid var(--border); border-radius: 12px; padding: 28px; }
+.contact-form h3 { font-size: 16px; font-weight: 700; margin-bottom: 20px; }
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.04em; }
+.form-group input, .form-group textarea, .form-group select {
+  width: 100%; padding: 10px 14px; border: 1.5px solid var(--border); border-radius: 7px;
+  font-family: 'Noto Serif Devanagari', serif; font-size: 14px; background: var(--white); color: var(--text); transition: border-color 0.18s;
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: var(--red); }
+.form-group textarea { resize: vertical; min-height: 90px; }
+
+/* FOOTER */
+footer { background: var(--text); color: rgba(255,255,255,0.8); }
+.footer-top {
+  max-width: 1100px; margin: 0 auto; padding: 48px 24px 36px;
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px;
+}
+.footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.footer-logo-circle {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: var(--red-dark); border: 2px solid var(--red);
+  display: flex; align-items: center; justify-content: center; font-size: 22px;
+}
+.footer-brand-name { font-size: 13.5px; font-weight: 700; color: #fff; line-height: 1.4; }
+.footer-brand p { font-size: 13px; line-height: 1.85; margin-bottom: 8px; }
+.footer-col h4 { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 8px; }
+.footer-col ul li a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 13px; transition: color 0.15s; }
+.footer-col ul li a:hover { color: #FCA5A5; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  max-width: 1100px; margin: 0 auto; padding: 16px 24px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; color: rgba(255,255,255,0.45); flex-wrap: wrap; gap: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .obj-grid { grid-template-columns: 1fr 1fr; }
+  .founder-grid { grid-template-columns: 1fr 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .const-grid { grid-template-columns: 1fr; }
+  .fund-grid { grid-template-columns: 1fr 1fr; }
+  .qual-grid, .disq-grid { grid-template-columns: 1fr; }
+  .mem-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .obj-grid, .mem-grid, .mem-grid-2, .act-grid, .founder-grid, .fund-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  .oath-signature { grid-template-columns: 1fr; }
+  .info-cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  स्थापना: २०६७ &nbsp;|&nbsp; केन्द्रीय कार्य समिति, काski &nbsp;|&nbsp; विधान: २०६७ (संशोधित विनियम २०८०) &nbsp;|&nbsp; NFCCA
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo-area">
+      <div class="logo-img">🎵</div>
+      <div>
+        <div class="org-name-ne">राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान, नेपाल</div>
+        <div class="org-name-en">National Folkhymn Chudka (Culture) Conservation Academy, Nepal</div>
+        <span class="org-abbr">NFCCA</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#about">हाम्रो बारे</a>
+      <a href="#objectives">उद्देश्य</a>
+      <a href="#activities">कार्यहरू</a>
+      <a href="#membership">सदस्यता</a>
+      <a href="#committee">समिति</a>
+      <a href="#constitution">विधान</a>
+      <a href="#founders">संस्थापक</a>
+      <a href="#contact">सम्पर्क</a>
+      <a href="#membership" class="nav-cta">सदस्य बन्नुहोस्</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">नेपालको लोकसंस्कृति संरक्षण गर्ने राष्ट्रिय संस्था</div>
+    <h1>राष्ट्रिय लोकभजन चुड्का (संस्कृति)<br>संरक्षण प्रतिष्ठान, नेपाल</h1>
+    <div class="hero-en">National Folkhymn Chudka (Culture) Conservation Academy, Nepal</div>
+    <p>
+      हाम्रो देश नेपाल बहुजाति, बहुभाषी, भेषभूषा, संस्कृति एवम् शालिग्रामले सु-सज्जित छ। हाम्रा मौलिक लोकसंस्कृतिको मर्म र भावनालाई कदर गर्दै खैंजडी, मुजुरा, कर्ताल, मृदङ्ग, हार्मोनियम, मादललगायत संगीतका साधनहरूको संरक्षण संवर्द्धन तथा लोकभजन, चुड्का, बालन, रामायण, कृष्णचरित्र, महाभारतलगायत पौराणिक भजनहरूलाई जीवित र अक्षुण्ण राख्नका लागि यो संस्था स्थापना गरेका छौं।
+    </p>
+    <div class="hero-btns">
+      <a href="#about" class="btn btn-white">📖 हाम्रो बारे जान्नुहोस्</a>
+      <a href="#membership" class="btn btn-outline-w">✋ सदस्य बन्नुहोस्</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-grid">
+    <div class="stat-item"><div class="stat-num">२०६७</div><div class="stat-label">स्थापना वर्ष</div></div>
+    <div class="stat-item"><div class="stat-num">५५</div><div class="stat-label">केन्द्रीय समिति सदस्य</div></div>
+    <div class="stat-item"><div class="stat-num">७</div><div class="stat-label">प्रदेश समितिहरू</div></div>
+    <div class="stat-item"><div class="stat-num">५</div><div class="stat-label">सदस्यता प्रकार</div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="s-inner">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="s-label">हाम्रो परिचय</div>
+        <div class="divider"></div>
+        <h2 class="s-title">संस्थाको <span>प्रस्तावना</span></h2>
+        <p class="lead">हाम्रो देश नेपाल बहुजाति, बहुभाषी, भेषभूषा, संस्कृति एवम् शालिग्रामले सु-सज्जित छ। तसर्थ, हाम्रा मौलिक लोकसंस्कृतिको मर्म र भावनालाई कदर गर्दै खैंजडी, मुजुरा, कर्ताल, मृदङ्ग, हार्मोनियम, मादललगायत संगीतका साधनहरूको संरक्षण संवर्द्धन गर्नको लागि प्राचीन कालदेखि चिनिएको र गाउँदै, नाच्दै आएका बालन, रामायण, कृष्णचरित्र, महाभारतलगायत पौराणिक भजनहरूको साथमा लोकभजन चुड्कालाई जीवित र अक्षुण्ण राख्नका लागि हामीलाई एक राष्ट्रिय स्तरको संगठनात्मक स्वरूपको संस्था आवश्यक परेकाले राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान, नेपाल नाउँको संस्था स्थापना गरेका छौं।</p>
+        <p>साथै यस संस्थाको विधान २०६७ लाई पुनर्लेखन गरी लुम्बिनी प्रदेशको बुटवलमा सम्पन्न तेस्रो केन्द्रीय महाधिवेशनबाट पारित गरिएको छ।</p>
+        <p>यस संस्था मुनाफारहित जनहितकारी सामाजिक संस्था हो। संस्थाको छाप र चिन्ह अनुसूची-१ बमोजिमको ढाँचामा हुनेछ — बिच भागमा हार्मोनियम, खैंजडी, मुजुरा, तबला, मुर्चुङ्गा, मादल आदि बाजाहरूको चित्र र सोको मुनि २०६७ साल अंकित हुनेछ।</p>
+        <div class="highlight-box">
+          <strong>संस्थाको पूरा नाम:</strong> राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान, नेपाल<br>
+          <strong>अंग्रेजी नाम (NFCCA):</strong> National Folkhymn Chudka (Culture) Conservation Academy<br>
+          <strong>विधान लागू मिति:</strong> विधान २०६७ (संशोधित विनियम २०८० महाधिवेशनबाट पारित)
+        </div>
+      </div>
+      <div>
+        <div class="info-cards">
+          <div class="info-card">
+            <div class="ic-icon">🏛️</div>
+            <div class="ic-label">संस्थाको प्रकार</div>
+            <div class="ic-val">मुनाफारहित जनहितकारी सामाजिक संस्था</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">📍</div>
+            <div class="ic-label">केन्द्रीय कार्यालय</div>
+            <div class="ic-val">कास्की जिल्ला, नेपाल</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">📅</div>
+            <div class="ic-label">स्थापना वर्ष</div>
+            <div class="ic-val">२०६७ साल</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">🎶</div>
+            <div class="ic-label">संरक्षित कला</div>
+            <div class="ic-val">खैंजडी, मुजुरा, कर्ताल, मृदङ्ग, हार्मोनियम, तबला, मादल, लोकभजन, चुड्का</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">⚖️</div>
+            <div class="ic-label">कानुनी सल्लाहकार</div>
+            <div class="ic-val">अधिवक्ता दुर्गाप्रसाद कोइराला, पोखरा-५, कास्की</div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">🌏</div>
+            <div class="ic-label">विदेश शाखा</div>
+            <div class="ic-val">जिल्ला समितिसरहको मान्यता प्रदान</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section class="objectives" id="objectives">
+  <div class="s-inner">
+    <div class="s-label">संस्थाका लक्ष्यहरू — दफा ४</div>
+    <div class="divider"></div>
+    <h2 class="s-title">संस्थाको <span>उद्देश्यहरू</span></h2>
+    <p class="s-sub">यो संस्थाको उद्देश्य देहायबमोजिम हुनेछ।</p>
+    <div class="obj-grid">
+      <div class="obj-card">
+        <div class="obj-icon">🎵</div>
+        <h3>संगीत साधनको संरक्षण र सम्वर्द्धन</h3>
+        <p>खैंजडी, मुजुरा, कर्ताल, मृदङ्ग, हर्मोनियम, तबला आदिको संरक्षण, सम्वर्द्धन तथा लोकभजन, चुड्का, कृतन, स्लोक, बालनलगायत संस्कृतिहरूको जगेर्ना, उत्थान र सोसम्बन्धी सबै कार्यक्रमहरू सञ्चालन गर्नेछ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">🤲</div>
+        <h3>अशक्त र गरिबहरूको उत्थान</h3>
+        <p>अशक्त, असहाय, गरिब, निमुखाहरूको उत्थानको लागि विभिन्न कार्यक्रमहरू सञ्चालन गर्ने र आवश्यक सहयोग गर्नेछ। अशक्तहरूको उत्थानमा सदैव प्रयत्नशील रहनेछ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">🏆</div>
+        <h3>प्रतियोगिता सञ्चालन</h3>
+        <p>विभिन्न समयमा विभिन्न प्रकारका खैंजडी, मुजुरा, कर्ताल, मृदङ्ग, हर्मोनियम, तबला आदि प्रयोग हुने लोकभजन, चुड्का, ख्याली, कीर्तन, श्लोक, बालनहरूको प्रतियोगिता सञ्चालन गर्नेछ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">💊</div>
+        <h3>अशक्त कलाकारको सहयोग कोष</h3>
+        <p>अशक्त कलाकारहरूका लागि छुट्टै कोष स्थापना गर्ने र सो कोषको रकमबाट अशक्त कलाकारहरूको औषधी उपचारमा राहत प्रदान गर्ने व्यवस्था गरिनेछ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">🌟</div>
+        <h3>विशिष्ट योगदानको सम्मान</h3>
+        <p>कला क्षेत्रमा उत्कृष्ट योगदान पुर्‍याउने व्यक्तिलाई विशिष्ट सम्मानको व्यवस्था मिलाउने छ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">🤝</div>
+        <h3>मैत्रीपूर्ण सम्बन्ध कायम</h3>
+        <p>खैंजडी, मुजरा, कर्ताल, मृदङ्ग, हर्मोनियम, तबला, मादल लगायत लोक बाजाहरू र लोकभजन चुड्का र लोकसंस्कृतिका शुभेच्छुकहरूबिच आपसी मैत्रीपूर्ण सदभावपूर्ण व्यवहार कायम राख्नेछ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">📚</div>
+        <h3>लोकसंस्कृति प्रकाशन</h3>
+        <p>समय-समयमा लोकसंस्कृतिसम्बन्धी लेख रचनाहरू प्रकाशन गर्ने, गराउने र साँस्कृतिक कार्यक्रमहरू सञ्चालन गर्ने, गराउने छ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">✍️</div>
+        <h3>रचनात्मक तथा सिर्जनात्मक कार्य</h3>
+        <p>अन्य रचनात्मक तथा सिर्जनात्मक कामहरू गर्ने, गराउने छ।</p>
+      </div>
+      <div class="obj-card">
+        <div class="obj-icon">🌐</div>
+        <h3>संगठन विस्तार</h3>
+        <p>प्रदेश समिति, जिल्ला समिति, म.न.पा. समिति, विदेश शाखा समिति, उप म.न.पा. समिति, न.पा. तथा गाउँपालिका र वडास्तरीय समिति गठन गरी संस्था विस्तार गरिनेछ।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="activities" id="activities">
+  <div class="s-inner">
+    <div class="s-label">कार्यान्वयन — दफा ५</div>
+    <div class="divider"></div>
+    <h2 class="s-title">उद्देश्य प्राप्त गर्न <span>गरिने कामहरू</span></h2>
+    <p class="s-sub">संस्थाले आफ्ना उद्देश्यहरू कार्यान्वयन गर्न देहायका कार्यहरू गर्नेछ।</p>
+    <div class="act-grid">
+      <div class="act-item">
+        <div class="act-num">क</div>
+        <p>संस्थाले नेपाल सरकारको प्रचलित कानुनबमोजिम सम्बन्धित निकायबाट अनुमति वा इजाजत प्राप्त गरी आफ्ना उद्देश्यहरू कार्यान्वयन गर्नेछ।</p>
+      </div>
+      <div class="act-item">
+        <div class="act-num">ख</div>
+        <p>संस्थालाई आवश्यक पर्ने भवन निर्माण गर्ने वा भाडामा लिनेछ र संस्थागत कार्यका लागि कम्प्युटर, टेलिफोन, प्रिन्टर, फोटोकपी मेसिनलगायत आवश्यक सामानहरू तथा सवारी साधन खरिद गर्नेछ वा भाडामा लिई प्रयोग गर्नेछ।</p>
+      </div>
+      <div class="act-item">
+        <div class="act-num">ग</div>
+        <p>संस्थालाई आवश्यक कर्मचारी नियुक्त गर्ने तथा तिनको सेवा-शर्तहरू निर्धारण गर्नेछ।</p>
+      </div>
+      <div class="act-item">
+        <div class="act-num">घ</div>
+        <p>संस्थामा प्राप्त रकम बैङ्कमा जम्मा गरी बैङ्क खाता सञ्चालन गर्नेछ।</p>
+      </div>
+      <div class="act-item">
+        <div class="act-num">ङ</div>
+        <p>यस संस्थाको आफ्ना उद्देश्यहरूअनुरूपमा क्रियाकलापहरू सञ्चालन र कार्यान्वयन गर्न यस विधानको दफा १० बमोजिम सदस्यता वितरण गरी आवश्यकताअनुसार प्रदेश समिति, जिल्ला समिति, म.न.पा. समिति, विदेश शाखा समिति, उप म.न.पा. समिति, न.पा. तथा गाउँपालिका र वडास्तरीय समिति गठन गरी संस्था विस्तार गरिनेछ।</p>
+      </div>
+      <div class="act-item">
+        <div class="act-num">च</div>
+        <p>विदेश शाखालाई जिल्ला समितिसरहको मान्यता प्रदान गरिनेछ।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section class="membership" id="membership">
+  <div class="s-inner">
+    <div class="s-label">सदस्यता — दफा ६, ७, ८, ९, १०</div>
+    <div class="divider"></div>
+    <h2 class="s-title">सदस्यताहरूको <span>वर्गीकरण</span></h2>
+    <p class="s-sub">यस संस्थामा देहायबमोजिम पाँच प्रकारका सदस्यहरूको वर्गीकरण गरिएको छ।</p>
+
+    <div class="mem-grid">
+      <div class="mem-card">
+        <div class="mem-type">साधारण सदस्य</div>
+        <div class="mem-sub">दफा ७ बमोजिम योग्यता पुगेको नेपाली नागरिक</div>
+        <div class="mem-fee">रू. ५०५/-</div>
+        <div class="mem-fee-note">प्रवेश शुल्क (एकपटक) | नवीकरण: रू. ३०५/-</div>
+        <ul class="mem-list">
+          <li>तोकिएको ढाँचामा आवेदन गर्नुपर्ने</li>
+          <li>शुल्क बुझाएपछि सदस्यता प्राप्त हुन्छ</li>
+          <li>एक कार्यकालसम्म नवीकरण गर्नु पर्दैन</li>
+          <li>नवीकरण नगरेमा मतदान सूचीबाट हटाइन्छ</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline-red">आवेदन गर्नुहोस्</a>
+      </div>
+      <div class="mem-card featured">
+        <div class="mem-badge">⭐ लोकप्रिय</div>
+        <div class="mem-type">आजीवन सदस्य</div>
+        <div class="mem-sub">लोकसंस्कृतिलाई अपनत्व ग्रहण गर्ने नेपाली नागरिक</div>
+        <div class="mem-fee">रू. ३,००५/-</div>
+        <div class="mem-fee-note">एकमुस्ट भुक्तानी | जीवनभर वैध</div>
+        <ul class="mem-list">
+          <li>एकमुस्ट रू. ३,००५/- बुझाउनुपर्ने</li>
+          <li>जीवनभरको लागि सदस्यता प्रदान</li>
+          <li>कार्यसमितिको निर्णयले दिइनेछ</li>
+          <li>संस्था वा समूहले रू. ५,००५/- तिरी लिन सक्ने</li>
+        </ul>
+        <a href="#contact" class="btn btn-red">आवेदन गर्नुहोस्</a>
+      </div>
+      <div class="mem-card">
+        <div class="mem-type">संस्थापक सदस्य</div>
+        <div class="mem-sub">संस्था दर्ता हुँदाको बखतका पदाधिकारी एवम् सदस्यहरू</div>
+        <div class="mem-fee">–</div>
+        <div class="mem-fee-note">संस्था स्थापनाकालमा स्वतः</div>
+        <ul class="mem-list">
+          <li>संस्था दर्ताको बखतका तदर्थ समितिका पदाधिकारी</li>
+          <li>चुन्ने र चुनिने मताधिकारको लागि विधानअनुसार शुल्क बुझाउनुपर्ने</li>
+          <li>सदस्यता शुल्क नियमानुसार बुझाउनुपर्ने</li>
+          <li>संस्थापक सदस्यको अधिकार र कर्तव्य</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline-red">थप जानकारी</a>
+      </div>
+    </div>
+
+    <div class="mem-grid-2">
+      <div class="mem-card">
+        <div class="mem-type">मानार्थ सदस्य</div>
+        <div class="mem-sub">संस्थाको विकासको लागि विशेष योगदान पुर्‍याउने व्यक्ति</div>
+        <div class="mem-fee" style="font-size:20px; color:var(--gold);">सिफारिसमा</div>
+        <div class="mem-fee-note">जिल्ला, प्रदेश वा केन्द्रको सिफारिस</div>
+        <ul class="mem-list">
+          <li>योग्यता पुगेका र संस्थाको विकासको लागि विशेष योगदान</li>
+          <li>तोकिएको ढाँचामा आवेदन गरेपछि दफा १० उपदफा ४ बमोजिम शुल्क बुझाउने</li>
+          <li>पालिका, जिल्ला, विदेश शाखा, प्रदेश वा केन्द्रको सिफारिसमा</li>
+          <li>केन्द्रीय कार्यसमितिमा सिफारिस गर्नुपर्नेछ</li>
+        </ul>
+      </div>
+      <div class="mem-card">
+        <div class="mem-type">सम्मानार्थ सदस्य</div>
+        <div class="mem-sub">समाजका प्रतिष्ठित समाजसेवीहरू, राष्ट्रसेवकहरू</div>
+        <div class="mem-fee" style="font-size:20px; color:var(--red);">निःशुल्क</div>
+        <div class="mem-fee-note">केन्द्रीय साधारण सभाबाट निर्णय</div>
+        <ul class="mem-list">
+          <li>समाजका प्रतिष्ठित समाजसेवीहरू, राष्ट्रसेवकहरू</li>
+          <li>राष्ट्रबाट विभूषित व्यक्तित्वहरू</li>
+          <li>संस्थाको विकासको लागि विशेष सहयोग र योगदान पुर्‍याउनेहरू</li>
+          <li>केन्द्रीय कार्यसमितिको सिफारिसमा केन्द्रीय साधारण सभाबाट निर्णय</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Qualification -->
+    <div class="qual-box" style="margin-bottom:20px;">
+      <h3>✅ सदस्यता प्राप्तिका लागि आवश्यक योग्यता — दफा ७</h3>
+      <div class="qual-grid">
+        <div class="qual-item">नेपाली नागरिक भएको</div>
+        <div class="qual-item">१६ वर्ष उमेर पुगेको महिला तथा पुरुष</div>
+        <div class="qual-item">मानसिक सन्तुलन नगुमाएको</div>
+        <div class="qual-item">सार्वजनिक सम्पत्तिको हिनामिना गरेको नठहरेको</div>
+        <div class="qual-item">नैतिक पतन देखिने फौजदारी र भ्रष्टाचारी अभियोगमा सजायँ नपाएको</div>
+        <div class="qual-item">सामाजिक कार्यमा अभिरुचि भएको</div>
+        <div class="qual-item">नेपाली लोकसंस्कृतिको कुनै एक विधासँग परिचित भएको</div>
+        <div class="qual-item">दामासाहीमा परेको नभएको</div>
+      </div>
+    </div>
+
+    <!-- Disqualification -->
+    <div class="disq-box">
+      <h3>❌ सदस्यता प्राप्त गर्न वा बहाल रहन नसक्ने अवस्था — दफा ८</h3>
+      <div class="disq-grid">
+        <div class="disq-item">गैर नेपाली नागरिक</div>
+        <div class="disq-item">१६ वर्ष उमेर पूरा नगरेको</div>
+        <div class="disq-item">मानसिक सन्तुलन गुमाएको</div>
+        <div class="disq-item">दामासाहीमा परेको</div>
+        <div class="disq-item">सार्वजनिक सम्पत्तिको हिनामिना गरेको ठहरिएको</div>
+        <div class="disq-item">नैतिक पतन देखिने भ्रष्टाचारको अभियोगमा सजायँ पाएको</div>
+        <div class="disq-item">कुनै प्रकारको चोरी, ठगी, कीर्ते वा जालसाभी गरेको</div>
+        <div class="disq-item">सम्बन्धित संस्थाको व्यवसायमा निजी स्वार्थ भएको</div>
+        <div class="disq-item">सदस्यता शुल्क बुझाउन बाँकी भएको</div>
+        <div class="disq-item">मृत्यु भएमा</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMITTEE -->
+<section class="committee" id="committee">
+  <div class="s-inner">
+    <div class="s-label">संगठनात्मक संरचना — दफा १३</div>
+    <div class="divider"></div>
+    <h2 class="s-title">कार्यसमितिको <span>गठन</span></h2>
+    <p class="s-sub">केन्द्रीय कार्यसमितिमा ४१ जनासम्मको निर्वाचित पदाधिकारी सदस्यहरू रहने र निवर्तमान अध्यक्ष १ जना पदेन, ७ प्रदेशबाट प्रदेश अध्यक्षहरू पदेन, अध्यक्षबाट मनोनीत ६ जना गरी जम्मा ५५ जनाको केन्द्रीय कार्यसमिति रहनेछ। सबै समितिको कार्यकाल ३ (तीन) वर्षको हुनेछ।</p>
+
+    <div class="comm-tabs">
+      <button class="tab-btn active" onclick="showTab('central', this)">केन्द्रीय समिति (५५)</button>
+      <button class="tab-btn" onclick="showTab('province', this)">प्रदेश समिति (४५)</button>
+      <button class="tab-btn" onclick="showTab('district', this)">जिल्ला समिति (३५)</button>
+      <button class="tab-btn" onclick="showTab('local', this)">स्थानीय समिति</button>
+    </div>
+
+    <div id="tab-central" class="tab-panel active">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>पद</th><th>संख्या</th><th>विवरण</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge">अध्यक्ष</span></td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>निवर्तमान अध्यक्ष</td><td>१ (पदेन)</td><td>स्वतः</td></tr>
+            <tr><td>वरिष्ठ उपाध्यक्ष (खुला)</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>उपाध्यक्ष (महिला)</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>उपाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>महासचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>उप-महासचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सचिव (सांगठनिक)</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सचिव (प्रशासनिक)</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सचिव (महिला)</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>कोषाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सह-कोषाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सह-सचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>खुल्ला सदस्य</td><td>२०</td><td>निर्वाचित</td></tr>
+            <tr><td>दलित सदस्य</td><td>१</td><td>समावेशी</td></tr>
+            <tr><td>जनजाति सदस्य</td><td>१</td><td>समावेशी</td></tr>
+            <tr><td>मधेसी सदस्य</td><td>१</td><td>समावेशी</td></tr>
+            <tr><td>अल्पसंख्यक सदस्य</td><td>१</td><td>समावेशी</td></tr>
+            <tr><td>अपाङ्ग सदस्य</td><td>१</td><td>समावेशी</td></tr>
+            <tr><td>खसआर्य सदस्य</td><td>१</td><td>समावेशी</td></tr>
+            <tr><td>महिला सदस्य</td><td>४</td><td>समावेशी</td></tr>
+            <tr><td>मनोनित सदस्य</td><td>६</td><td>अध्यक्षबाट मनोनित</td></tr>
+            <tr><td>प्रदेश अध्यक्ष (पदेन)</td><td>७</td><td>स्वतः (७ प्रदेश)</td></tr>
+            <tr class="total-row"><td>जम्मा</td><td>५५</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-province" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>पद</th><th>संख्या</th><th>विवरण</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge">अध्यक्ष</span></td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>निवर्तमान अध्यक्ष (पदेन)</td><td>१</td><td>स्वतः</td></tr>
+            <tr><td>वरिष्ठ उपाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>महिला उपाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>खुल्ला उपाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>महासचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>कोषाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सह-कोषाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>खसआर्य, दलित, जनजाति, मधेसी, अल्पसंख्यक, अपाङ्ग सदस्य</td><td>६</td><td>समावेशी</td></tr>
+            <tr><td>महिला सदस्य</td><td>४</td><td>समावेशी</td></tr>
+            <tr><td>खुल्ला निर्वाचित सदस्य</td><td>२२</td><td>निर्वाचित</td></tr>
+            <tr><td>मनोनित सदस्य</td><td>४</td><td>–</td></tr>
+            <tr class="total-row"><td>जम्मा</td><td>४५</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:12px; font-size:13px; color:var(--muted);">* जिल्ला अध्यक्षहरू पदेन हुँदा प्रदेश कमिटी सदस्य बराबर हुनेछन् तर प्रदेश कमिटीमा मताधिकार हुने छैन।</p>
+    </div>
+
+    <div id="tab-district" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>पद</th><th>संख्या</th><th>विवरण</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge">अध्यक्ष</span></td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>निवर्तमान अध्यक्ष (पदेन)</td><td>१</td><td>स्वतः</td></tr>
+            <tr><td>खुल्ला उपाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>महिला उपाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सह-सचिव</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>कोषाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>सह-कोषाध्यक्ष</td><td>१</td><td>निर्वाचित</td></tr>
+            <tr><td>खुल्ला निर्वाचित सदस्य</td><td>१५</td><td>निर्वाचित</td></tr>
+            <tr><td>खसआर्य, दलित, जनजाति, मधेसी, अल्पसंख्यक, अपाङ्ग सदस्य</td><td>६</td><td>समावेशी</td></tr>
+            <tr><td>महिला सदस्य</td><td>३</td><td>समावेशी</td></tr>
+            <tr><td>मनोनित सदस्य</td><td>३</td><td>–</td></tr>
+            <tr class="total-row"><td>जम्मा</td><td>३५</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-local" class="tab-panel">
+      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; flex-wrap:wrap;">
+        <div>
+          <h3 style="font-size:14px; font-weight:700; margin-bottom:12px; color:var(--red-dark);">महानगर/उपमहानगर/नगर/गाउँपालिका (२५ सदस्य)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>पद</th><th>सं.</th></tr></thead>
+              <tbody>
+                <tr><td>अध्यक्ष</td><td>१</td></tr>
+                <tr><td>निवर्तमान (पदेन)</td><td>१</td></tr>
+                <tr><td>उपाध्यक्ष</td><td>१</td></tr>
+                <tr><td>सचिव</td><td>१</td></tr>
+                <tr><td>कोषाध्यक्ष</td><td>१</td></tr>
+                <tr><td>सह-सचिव</td><td>१</td></tr>
+                <tr><td>सह-कोषाध्यक्ष</td><td>१</td></tr>
+                <tr><td>खुल्ला सदस्य</td><td>८</td></tr>
+                <tr><td>समावेशी सदस्य</td><td>७</td></tr>
+                <tr><td>मनोनित</td><td>२</td></tr>
+                <tr class="total-row"><td>जम्मा</td><td>२५</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:14px; font-weight:700; margin-bottom:12px; color:var(--red-dark);">वडा समिति (१७ सदस्य)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>पद</th><th>सं.</th></tr></thead>
+              <tbody>
+                <tr><td>अध्यक्ष</td><td>१</td></tr>
+                <tr><td>निवर्तमान (पदेन)</td><td>१</td></tr>
+                <tr><td>उपाध्यक्ष</td><td>१</td></tr>
+                <tr><td>सचिव</td><td>१</td></tr>
+                <tr><td>कोषाध्यक्ष</td><td>१</td></tr>
+                <tr><td>सह-सचिव</td><td>१</td></tr>
+                <tr><td>महिला सदस्य</td><td>२</td></tr>
+                <tr><td>खुला निर्वाचित</td><td>७</td></tr>
+                <tr><td>मनोनित</td><td>२</td></tr>
+                <tr class="total-row"><td>जम्मा</td><td>१७</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:14px; font-weight:700; margin-bottom:12px; color:var(--red-dark);">टोल समिति (११ सदस्य)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>पद</th><th>सं.</th></tr></thead>
+              <tbody>
+                <tr><td>अध्यक्ष</td><td>१</td></tr>
+                <tr><td>उपाध्यक्ष</td><td>१</td></tr>
+                <tr><td>सचिव</td><td>१</td></tr>
+                <tr><td>कोषाध्यक्ष</td><td>१</td></tr>
+                <tr><td>सदस्य</td><td>७</td></tr>
+                <tr class="total-row"><td>जम्मा</td><td>११</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12px; color:var(--muted); margin-top:8px;">* प्रत्येक समितिमा ३३% महिला सुनिश्चित हुनुपर्नेछ।</p>
+        </div>
+      </div>
+      <div style="background:var(--red-light); border-radius:10px; padding:18px; margin-top:20px;">
+        <p style="font-size:13.5px; color:var(--red-dark); line-height:1.85;"><strong>सल्लाहकार समिति:</strong> केन्द्रीय सल्लाहकार समिति १३ जनासम्म | प्रदेश सल्लाहकार समिति ११ जनासम्म | जिल्ला सल्लाहकार समिति ७ जनासम्म | पालिका सल्लाहकार समिति ५ जनासम्म | वडा सल्लाहकार समिति ३ जनासम्म।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSTITUTION RULES -->
+<section class="constitution" id="constitution">
+  <div class="s-inner">
+    <div class="s-label">विधान व्यवस्था</div>
+    <div class="divider"></div>
+    <h2 class="s-title">संस्थाको <span>विधान र नियमहरू</span></h2>
+    <p class="s-sub">साधारणसभा, कोष व्यवस्था, लेखापरीक्षण, निर्वाचन तथा अन्य महत्त्वपूर्ण व्यवस्थाहरू।</p>
+    <div class="const-grid">
+      <div class="const-card">
+        <h3>📋 साधारणसभाको काम, कर्तव्य र अधिकार — दफा १२</h3>
+        <ul>
+          <li>कार्यसमितिले पेस गरेको योजना कार्यक्रमहरूको र वार्षिक बजेट पारित गर्ने</li>
+          <li>वार्षिक लेखापरीक्षण प्रतिवेदनमाथि छलफल गरेर अनुमोदन गर्ने र अनियमित बेरुजु रकमहरू असुल गर्न निर्देशन दिने</li>
+          <li>लेखापरीक्षकको नियुक्ति गर्ने</li>
+          <li>संस्थाको वार्षिक कार्य प्रगति विवरण र संस्थाले गरेको कार्यहरूको मूल्याङ्कन गरी कार्यसमितिलाई आवश्यक निर्देशन दिने</li>
+          <li>संस्थाको कार्यसमितिको पदावधि पुगेको अवस्थामा कार्यसमितिका पदाधिकारीहरूको विधानबमोजिमको प्रक्रियाअन्तर्गत रही निर्वाचन गर्ने</li>
+          <li>विधान संशोधन गर्नुपर्ने आवश्यक देखिएमा संशोधन गरी स्वीकृतिको लागि स्थानीय अधिकारीसमक्ष सिफारिस गरी पठाउने</li>
+          <li>कार्यसमितिबाट संस्थाको हित अनुकूल भएका नियम, विनियमहरू तथा काम कारबाहीहरूको औचित्य हेरी अनुमोदन गर्ने</li>
+          <li>संस्थाको आफ्नै आन्तरिक स्रोतबाट व्यहोर्ने गरी कार्यसमितिले पेस गरेको कर्मचारीहरूको दरबन्दी, पारिश्रमिक भत्ता तथा अन्य सुविधाहरूको आवश्यकताअनुरूप स्वीकृति प्रदान गर्ने</li>
+          <li>संस्थाको विधान संशोधन तथा नियम, विनियम स्वीकृत गर्ने</li>
+        </ul>
+      </div>
+      <div class="const-card">
+        <h3>💰 कोषको व्यवस्था तथा आम्दानी स्रोत — दफा १८</h3>
+        <ul>
+          <li>सदस्यताबापत प्राप्त प्रवेश शुल्क र सदस्यता शुल्क रकम</li>
+          <li>कसैले इच्छाले दिएको अनुदान र सहायताबापत प्राप्त रकम</li>
+          <li>संस्थाले चल-अचल सम्पत्ति वा अन्य वस्तुको बिक्रीबाट प्राप्त रकम</li>
+          <li>विदेशी संस्था, व्यक्ति वा अन्तर्राष्ट्रिय संघसंस्थाबाट सहयोगबापत प्राप्त रकम</li>
+          <li>स्थानीय निकाय, प्रदेश सरकार र संघीय सरकारबाट प्राप्त अनुदान वा सहयोगबापत प्राप्त रकम</li>
+          <li>संस्थाको उद्देश्यअनुरूप आयोजना गरिएको समारोह, कार्यक्रम आदिबाट प्राप्त रकम</li>
+          <li>संस्थाले कार्यविधि बनाई लोक भजन संस्कृति स्रष्टा उत्थान अक्षय कोष स्थापना गरी सञ्चालन गर्न सक्नेछ</li>
+        </ul>
+      </div>
+      <div class="const-card">
+        <h3>🗳️ निर्वाचन सम्बन्धी व्यवस्था — दफा २२</h3>
+        <ul>
+          <li>कार्यसमितिको निर्वाचन प्रयोजनको लागि कम्तीमा ३ (तीन) जनाको निर्वाचन समिति कार्यसमितिको सहमतिद्वारा गठन गरिनेछ</li>
+          <li>निर्वाचन समितिले प्रचलित कानुनको परिधिभित्र रहेर निर्वाचन कार्यविधि आफैँ व्यवस्थित गर्नेछ</li>
+          <li>निर्वाचनसम्बन्धी विवाद उत्पन्न भएमा निर्वाचन समितिले गरेको निर्णय नै अन्तिम हुनेछ</li>
+          <li>निर्वाचन सम्पन्न भएको भोलिपल्ट निर्वाचन समिति स्वतः विघटन हुनेछ</li>
+          <li>निर्वाचन पश्चात् निर्वाचित भएको १ वर्ष नपुगी वा अविश्वासको प्रस्ताव विफल भएको ६ महिना नपुगी त्यस्तो व्यक्तिउपर पुनः अविश्वासको प्रस्ताव ल्याउन पाइने छैन</li>
+        </ul>
+      </div>
+      <div class="const-card">
+        <h3>📊 संस्था लेखा र लेखापरीक्षण — दफा २१</h3>
+        <ul>
+          <li>संस्थाको आय-व्ययको लेखा प्रचलित कानुनबमोजिम स्पष्ट तवरले राखिनेछ</li>
+          <li>संस्थाको लेखापरीक्षण प्रचलित कानुनबमोजिम रजिस्टर्ड लेखापरीक्षकबाट हुनेछ</li>
+          <li>नेपाल सरकार वा समाज कल्याण परिषद्ले चाहेमा जुनसुकै बखतमा पनि आफैँ वा मातहतका कर्मचारीहरू खटाइ संस्थाको हिसाबकिताब जाँच गर्न/गराउन सक्नेछ</li>
+          <li>लेखापरीक्षकको नियुक्ति साधारणसभाबाट हुनेछ; तर, प्रथम वार्षिक साधारणसभा नभएसम्म लेखापरीक्षकको नियुक्ति कार्यसमितिबाट हुनेछ</li>
+        </ul>
+      </div>
+      <div class="const-card">
+        <h3>⚖️ अविश्वासको प्रस्ताव — दफा २४</h3>
+        <ul>
+          <li>अविश्वासको प्रस्ताव लिखित रूपमा स्पष्ट खुलाई नेपाली भाषामा शिष्ट शब्दको प्रयोग गरी लेखिएको हुनुपर्छ</li>
+          <li>प्रस्तावको विषय स्पष्ट र व्यावहारिक हुनुपर्छ</li>
+          <li>साधारणसभा सदस्यहरूमध्येबाट कम्तीमा १/४ (एक चौथाइ) सदस्यहरूको प्रस्ट नाम, थर, ठेगानासहित खुलाई हस्ताक्षर भएको हुनुपर्छ</li>
+          <li>साधारणसभाको कूल सदस्य संख्याको २/३ (दुई तिहाइ) बहुमतले अविश्वासको प्रस्ताव पारित हुनेछ</li>
+          <li>त्यस्तो प्रस्ताव पारित भएमा प्रस्तावित पक्षका व्यक्तिहरू पद मुक्त हुने छन्</li>
+        </ul>
+      </div>
+      <div class="const-card">
+        <h3>📜 विधान संशोधन — दफा २५</h3>
+        <ul>
+          <li>यस संस्थाको विधानको दफा ७ अनुसार बनेका सदस्यहरूबाट दफा १० को उपदफा १ (घ) र उपदफा ३ (क) बमोजिम छनोट प्रतिनिधिहरूको कूलसंख्याको २/३ (दुई तिहाइ) साधारणसभा सदस्यहरूले अनुमोदन गरेपश्चात् मात्र संस्थाको पुनर्लेखन वा कुनै दफा संशोधन वा खारेजका लागि स्थानीय अधिकारीसमक्ष सिफारिस गरी पठाउनुपर्नेछ</li>
+          <li>स्थानीय अधिकारीबाट स्वीकृत भएपश्चात् मात्र संस्थाको कुनै दफा संशोधन वा खारेज भएको मानिनेछ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDERS -->
+<section class="founders" id="founders">
+  <div class="s-inner">
+    <div class="s-label">संस्थापकहरू — दफा ३४</div>
+    <div class="divider"></div>
+    <h2 class="s-title">संस्थापक <span>पदाधिकारीहरू तथा सदस्यहरू</span></h2>
+    <p class="s-sub">संस्थाका संस्थापक पदाधिकारीहरू तथा सदस्य र कानुनी सल्लाहकार देहायबमोजिम रहनुभएको छ।</p>
+    <div class="founder-grid">
+      <div class="founder-card">
+        <div class="f-num">१</div>
+        <h3>प्रजापति पराजुली</h3>
+        <div class="f-post">अध्यक्ष</div>
+        <div class="f-addr">📍 पोखरा-३, नदीपुर &nbsp;|&nbsp; 📞 ९८५६०२३०८४</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">२</div>
+        <h3>शशीधर पराजुली</h3>
+        <div class="f-post">उपाध्यक्ष</div>
+        <div class="f-addr">📍 पोखरा-३, नदीपुर</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">३</div>
+        <h3>जीवन दाहाल</h3>
+        <div class="f-post">सचिव</div>
+        <div class="f-addr">📍 पोखरा-५, मालेपाटन</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">४</div>
+        <h3>सीता केसी</h3>
+        <div class="f-post">कोषाध्यक्ष</div>
+        <div class="f-addr">📍 पोखरा-१५, स्यानीपाटन</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">५</div>
+        <h3>होमनाथ पहारी</h3>
+        <div class="f-post">सदस्य (कटहरे माइला दाइ)</div>
+        <div class="f-addr">📍 पोखरा-६, वैदाम</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">६</div>
+        <h3>श्रीराम अधिकारी</h3>
+        <div class="f-post">सदस्य</div>
+        <div class="f-addr">📍 पोखरा-६, वैदाम, डिहीकोपाटन</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">७</div>
+        <h3>केशव देवकोटा</h3>
+        <div class="f-post">सदस्य</div>
+        <div class="f-addr">📍 पोखरा-१३, आर्वी</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">८</div>
+        <h3>धनमाया श्रेष्ठ</h3>
+        <div class="f-post">सदस्य</div>
+        <div class="f-addr">📍 पोखरा-६, वैदाम</div>
+      </div>
+      <div class="founder-card">
+        <div class="f-num">९</div>
+        <h3>भोजकुमारी कुमाल</h3>
+        <div class="f-post">सदस्य</div>
+        <div class="f-addr">📍 पोखरा-२७, रिठेपानी</div>
+      </div>
+      <div class="founder-card" style="grid-column:span 3; background:linear-gradient(135deg,var(--red-light),var(--cream)); border-color:#FCA5A5;">
+        <div class="f-num" style="background:var(--gold);">१०</div>
+        <h3>अधिवक्ता दुर्गाप्रसाद कोइराला</h3>
+        <div class="f-post" style="color:var(--gold); font-size:13px;">संस्थाको विधान मस्यौदा तथा संस्थापक कानुनी सल्लाहकार</div>
+        <div class="f-addr">📍 पोखरा-५, कास्की</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OATH -->
+<section class="oath">
+  <div class="s-inner">
+    <div class="oath-box">
+      <div class="s-label" style="color:#FCA5A5; text-align:center;">अनुसूची-२ | निर्वाचित पदाधिकारीको शपथ</div>
+      <h2 style="margin-top:8px;">निर्वाचित पदाधिकारीले खाने शपथ ग्रहण</h2>
+      <div class="oath-text">
+        म ............................................ राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान नेपालको ............... समितिको ............... पदमा रही संस्थाको सधैँ भलो हुने काम र आफ्नो पदीय जिम्मेवारीको पूर्ण पालन गर्नेछु। संस्थालाई कुनै किसिमको हानिनोक्सानी पुर्‍याउने छैन। नेपाली लोकभजन, गीत संगीतलाई संरक्षण तथा संवर्द्धन गर्न लागिपर्नेछु र संस्थाको विधानबमोजिम कार्य गर्नेछु। संस्थाको विधान विपरीत कुनै काम गर्ने छैन।
+        <br><br>
+        <strong style="font-size:17px;">जय राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान नेपाल! 🙏</strong>
+      </div>
+      <div class="oath-signature">
+        <div class="sign-block">
+          <div class="sign-title">शपथ गराउने अधिकारीको</div>
+          <div class="sign-line">क) नाम : ................................</div>
+          <div class="sign-line">ख) पद : ................................</div>
+          <div class="sign-line">ग) दस्तखत : ................................</div>
+          <div class="sign-line">घ) मिति : ................................</div>
+        </div>
+        <div class="sign-block">
+          <div class="sign-title">शपथ ग्रहण गर्ने पदाधिकारीको</div>
+          <div class="sign-line">क) नाम : ................................</div>
+          <div class="sign-line">ख) पद : ................................</div>
+          <div class="sign-line">ग) दस्तखत : ................................</div>
+          <div class="sign-line">घ) मिति : ................................</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="s-inner">
+    <div class="contact-grid">
+      <div>
+        <div class="s-label">हामीलाई भेट्नुहोस्</div>
+        <div class="divider"></div>
+        <h2 class="s-title">सम्पर्क <span>विवरण</span></h2>
+        <p style="font-size:14px; color:var(--muted); margin-bottom:28px; line-height:1.85;">सदस्यता, कार्यक्रम, वा अन्य जानकारीको लागि हामीलाई सम्पर्क गर्न सक्नुहुन्छ। हामी आपको सेवामा सदैव तत्पर छौं।</p>
+        <div class="contact-row">
+          <div class="contact-icon">🏢</div>
+          <div><h4>केन्द्रीय कार्यालय</h4><p>कास्की जिल्ला, नेपाल</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">👤</div>
+          <div><h4>संस्थापक अध्यक्ष</h4><p>प्रजापति पराजुली, पोखरा-३, नदीपुर</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">📞</div>
+          <div><h4>फोन</h4><p>९८५६०२३०८४</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">⚖️</div>
+          <div><h4>कानुनी सल्लाहकार</h4><p>अधिवक्ता दुर्गाप्रसाद कोइराला, पोखरा-५, कास्की</p></div>
+        </div>
+        <div style="background:var(--red-light); border-radius:10px; padding:18px; margin-top:10px;">
+          <p style="font-size:13.5px; color:var(--red-dark); line-height:1.85;">
+            <strong>📌 सदस्यता नवीकरण जानकारी:</strong><br>
+            साधारण सदस्यले पुनः रू. ३०५/- बुझाई नवीकरण गर्नुपर्नेछ। नवीकरण नगरेका साधारण सदस्यलाई मतदान सूचीबाट हटाइन्छ। सदस्यता शुल्क रसिद प्याड केन्द्रले छपाई सम्बन्धित प्रदेश, जिल्ला र विदेश शाखालाई वितरण गर्नेछ।
+          </p>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>✉️ सन्देश पठाउनुहोस्</h3>
+        <div class="form-group">
+          <label>पूरा नाम</label>
+          <input type="text" placeholder="आफ्नो नाम लेख्नुहोस्">
+        </div>
+        <div class="form-group">
+          <label>फोन नम्बर</label>
+          <input type="tel" placeholder="फोन नम्बर">
+        </div>
+        <div class="form-group">
+          <label>इमेल ठेगाना</label>
+          <input type="email" placeholder="इमेल ठेगाना">
+        </div>
+        <div class="form-group">
+          <label>जिल्ला / ठेगाना</label>
+          <input type="text" placeholder="आफ्नो जिल्ला वा ठेगाना">
+        </div>
+        <div class="form-group">
+          <label>विषय</label>
+          <select>
+            <option>सदस्यता बारे जानकारी</option>
+            <option>आजीवन सदस्यता</option>
+            <option>साधारण सदस्यता</option>
+            <option>कार्यक्रम सम्बन्धी</option>
+            <option>जिल्ला/प्रदेश समिति गठन</option>
+            <option>विदेश शाखा सम्बन्धी</option>
+            <option>अन्य</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>सन्देश</label>
+          <textarea placeholder="आफ्नो सन्देश लेख्नुहोस्..."></textarea>
+        </div>
+        <button class="btn btn-red" style="width:100%; border:none; font-size:14px; padding:13px; cursor:pointer;">
+          📤 सन्देश पठाउनुहोस्
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-circle">🎵</div>
+        <div class="footer-brand-name">राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान, नेपाल</div>
+      </div>
+      <p>नेपालको लोकसंस्कृति, भजन र पारम्परिक संगीत साधनहरूको संरक्षण र संवर्द्धनको लागि समर्पित राष्ट्रिय संस्था।</p>
+      <p style="font-size:12px; color:rgba(255,255,255,0.4); margin-top:6px;">NFCCA | स्थापना: २०६७ | विधान: २०६७ (संशोधित विनियम २०८०)</p>
+    </div>
+    <div class="footer-col">
+      <h4>त्वरित लिंकहरू</h4>
+      <ul>
+        <li><a href="#about">हाम्रो बारे</a></li>
+        <li><a href="#objectives">उद्देश्यहरू</a></li>
+        <li><a href="#activities">कार्यहरू</a></li>
+        <li><a href="#committee">समिति संरचना</a></li>
+        <li><a href="#constitution">विधान</a></li>
+        <li><a href="#founders">संस्थापकहरू</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>सदस्यता प्रकार</h4>
+      <ul>
+        <li><a href="#membership">साधारण सदस्य — रू. ५०५/-</a></li>
+        <li><a href="#membership">आजीवन सदस्य — रू. ३,००५/-</a></li>
+        <li><a href="#membership">संस्थापक सदस्य</a></li>
+        <li><a href="#membership">मानार्थ सदस्य</a></li>
+        <li><a href="#membership">सम्मानार्थ सदस्य</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>सम्पर्क</h4>
+      <ul>
+        <li><a href="#">📍 कास्की जिल्ला, नेपाल</a></li>
+        <li><a href="#">📞 ९८५६०२३०८४</a></li>
+        <li><a href="#">👤 प्रजापति पराजुली (अध्यक्ष)</a></li>
+        <li><a href="#contact">सन्देश पठाउनुहोस्</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© २०६७–२०८१ राष्ट्रिय लोकभजन चुड्का (संस्कृति) संरक्षण प्रतिष्ठान, नेपाल। सर्वाधिकार सुरक्षित।</span>
+    <span>National Folkhymn Chudka (Culture) Conservation Academy, Nepal (NFCCA)</span>
+  </div>
+</footer>
+
+<script>
+function showTab(tabId, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + tabId).classList.add('active');
+  btn.classList.add('active');
+}
+
+// Nav highlight on scroll
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  document.querySelectorAll('section[id]').forEach(sec => {
+    if (scrollY >= sec.offsetTop - 100) {
+      navLinks.forEach(a => { a.style.background = ''; a.style.color = ''; });
+      const link = document.querySelector('nav a[href="#' + sec.id + '"]');
+      if (link && !link.classList.contains('nav-cta')) {
+        link.style.background = 'var(--red-light)';
+        link.style.color = 'var(--red-dark)';
+      }
+    }
+  });
+});
+</script>
+</body>
+</html>
